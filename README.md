@@ -8,18 +8,19 @@ I'm a passionate AI Engineer specializing in building intelligent systems, deplo
 
 ### My Core Tech Stack
 
-* **Programming:** Python, SQL, Bash
-* **AI & Machine Learning:** PyTorch / TensorFlow, Hugging Face, LangChain
+* **Programming:** Python, TypeScript, JavaScript, SQL, Bash
+* **AI & Machine Learning:** PyTorch / TensorFlow, Hugging Face, LangChain / LangGraph
 * **Databases & Vector Stores:** PostgreSQL, Pinecone, Redis
 * **Backend & APIs:** FastAPI, Postman, Pydantic
-* **Infrastructure & DevOps:** Docker, Git
+* **Frontend:** React, Next.js, Vite
+* **Infrastructure & DevOps:** Docker, Git, GitHub Actions
 * **Agentic Tools:** Claude Code, Codex, Custom LLMs
 
 ### Languages & Tools
 <!-- This will auto-generate a beautiful grid of modern icons! -->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,postgres,postman,docker,git,vscode,pytorch,tensorflow,fastapi,azure&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,fastapi,pytorch,tensorflow,postgres,redis,docker,git,azure,vscode&theme=dark" />
   </a>
 </p>
 
@@ -30,6 +31,22 @@ I'm a passionate AI Engineer specializing in building intelligent systems, deplo
 - 🚀 Currently working on integrating AI agents into scalable architectures.
 - 💬 Deep diving into advanced prompting techniques, RAG pipelines, and agentic workflows.
 - 🌱 Always learning new ways to optimize model deployment and inference.
+
+---
+
+### 🛠️ Projects
+
+🏠 [Mordomo](https://github.com/MarianaCoelho9/Mordomo) (new)
+- A personal operating system built as an Obsidian vault, where the agent writes both the data *and* the interface that renders it. Agent as the write path, Dataview as the read path — so using the software and modifying the software become the same action.
+
+`JavaScript` `Obsidian` `Dataview` `Claude Code` `Agent Skills`
+
+
+🎨 [canvases](https://github.com/MarianaCoelho9/canvases) (new)
+- Generative-UI research harness asking how much freedom a model should have over the *presentation* of its answers. A three-tier freedom dial — restricted, declarative, free — where one setting swaps the entire toolset, keeping the tier a clean independent variable.
+
+`Python` `FastAPI` `LangGraph` `React` `Vite` `AG-UI` `Generative UI`
+
 
 🏥 [TriageKeep](https://github.com/MarianaCoelho9/triage-keep)
 - Voice-driven clinical triage assistant built for the MedGemma Impact Challenge. Patients speak naturally; the system transcribes, reasons with MedGemma 27B, replies in speech, and outputs a structured FHIR report — all in real time.
@@ -58,8 +75,7 @@ I'm a passionate AI Engineer specializing in building intelligent systems, deplo
 ---
 
 ### 📫 Let's Connect
-<!-- Replace these '#' links with your actual URLs! -->
-<a href="www.linkedin.com/in/mariana-fm-coelho
-" target="_blank">
+
+<a href="https://www.linkedin.com/in/mariana-fm-coelho" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" />
 </a>
